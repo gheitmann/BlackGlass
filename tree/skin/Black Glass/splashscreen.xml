@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <description>splashscreen background</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>splash.jpg</texture>
+    </control>
+    <control>
+      <description>splashscreen text</description>
+      <type>label</type>
+      <id>2</id>
+      <textsize>22</textsize>
+      <posX>216</posX>
+      <posY>312</posY>
+      <width>848</width>
+      <height>96</height>
+      <textcolor>#ffffff</textcolor>
+    </control>
+  </controls>
+</window>
