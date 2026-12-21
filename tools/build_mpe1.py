@@ -83,7 +83,7 @@ def build_description(args, files):
     el(general, "HomePage", args.homepage)
     el(general, "ForumPage", args.forum)
     el(general, "UpdateUrl")
-    version_node(general, args.version)
+    version_node(general, args.version_values)
     el(general, "ExtensionDescription", args.description)
     el(general, "VersionDescription", args.version_notes)
     el(general, "ReleaseDate", args.release_date)
@@ -168,6 +168,20 @@ def main() -> None:
         sys.exit(f"MpeIndex fehlgeschlagen: {result.stdout} {result.stderr}")
 
     root = ET.parse(indexed).getroot()
+    # MpeIndex derives some GeneralInfo fields itself; enforce the explicit package metadata.
+    general = root.find("GeneralInfo")
+    if general is not None:
+        ver = general.find("Version")
+        if ver is not None:
+            for key, value in zip(("Major", "Minor", "Build", "Revision"), args.version_values):
+                node = ver.find(key)
+                if node is None:
+                    node = ET.SubElement(ver, key)
+                node.text = str(value)
+        platform = general.find("PlatformCompatibility")
+        if platform is None:
+            platform = ET.SubElement(general, "PlatformCompatibility")
+        platform.text = "AnyCPU"
     entries = root.findall("./Groups/Items/GroupItem/Files/Items/FileItem")
     unique = root.findall("./UniqueFileList/Items/FileItem")
     if not unique:

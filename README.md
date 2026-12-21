@@ -30,6 +30,9 @@ Basic Home tile wall, a theme folder (Xmas) and plugin window skins.
 - Rebuilt the package with the original extension GUID
   `b152a9ee-1e6c-486e-8083-99dff5adc83f`; original 2,507 skin files and the Xmas
   theme are kept.
+- `tools/build_mpe1.py` now writes the explicit package version and
+  `AnyCPU` platform after MpeIndex indexing; MpeIndex otherwise rewrites these
+  fields.
 
 ## Known limits
 
@@ -38,9 +41,10 @@ Basic Home tile wall, a theme folder (Xmas) and plugin window skins.
 - Plugin windows whose plugins are not installed in the test client are
   documented as plugin-provided; the UI tests cover the Basic Home and Xmas
   themes only.
-- Black Glass HD, Black Glass Nova and Black Glass Nova HD are separate legacy
-  entries; the public upstream repository only contains the base Black Glass
-  tree ported here.
+- Black Glass HD, Black Glass Nova and Black Glass Nova HD are ported in
+  separate repositories: [BlackGlassHD](https://github.com/gheitmann/BlackGlassHD),
+  [BlackGlassNova](https://github.com/gheitmann/BlackGlassNova) and
+  [BlackGlassNovaHD](https://github.com/gheitmann/BlackGlassNovaHD).
 
 ## Install
 
