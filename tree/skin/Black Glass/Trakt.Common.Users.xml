@@ -1,0 +1,154 @@
+<window>
+  <controls>
+    <control>
+      <description>Avatar</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>81</posX>
+      <posY>171</posY>
+      <height>253</height>
+      <width>253</width>
+      <keepaspectratio>yes</keepaspectratio>
+      <zoom>yes</zoom>
+      <texture>#selectedthumb</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Username</description>
+      <type>label</type>
+      <label>#Trakt.User.Username</label>
+      <id>0</id>
+      <posX>377</posX>
+      <posY>168</posY>
+      <font>font14</font>
+      <width>327</width>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!string.equals(#Trakt.User.Username,)</visible>
+    </control>
+    <control>
+      <description>FullName label</description>
+      <type>label</type>
+      <label>#Trakt.Translation.FullName.Label</label>
+      <id>0</id>
+      <width>173</width>
+      <posX>377</posX>
+      <posY>205</posY>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!string.equals(#Trakt.User.FullName,)</visible>
+    </control>
+    <control>
+      <description>FullName value</description>
+      <type>fadelabel</type>
+      <label>#Trakt.User.FullName</label>
+      <id>0</id>
+      <width>167</width>
+      <posX>559</posX>
+      <posY>205</posY>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!string.equals(#Trakt.User.FullName,)</visible>
+    </control>
+    <control>
+      <description>Gender label</description>
+      <type>label</type>
+      <label>#Trakt.Translation.Gender.Label</label>
+      <id>0</id>
+      <width>173</width>
+      <posX>377</posX>
+      <posY>231</posY>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!string.equals(#Trakt.User.Gender,)</visible>
+    </control>
+    <control>
+      <description>Gender value</description>
+      <type>fadelabel</type>
+      <label>#Trakt.User.Gender</label>
+      <id>0</id>
+      <width>167</width>
+      <posX>559</posX>
+      <posY>231</posY>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!string.equals(#Trakt.User.Gender,)</visible>
+    </control>
+    <control>
+      <description>Location label</description>
+      <type>label</type>
+      <label>#Trakt.Translation.Location.Label</label>
+      <id>0</id>
+      <width>173</width>
+      <posX>377</posX>
+      <posY>256</posY>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!string.equals(#Trakt.User.Location,)</visible>
+    </control>
+    <control>
+      <description>Location value</description>
+      <type>fadelabel</type>
+      <label>#Trakt.User.Location</label>
+      <id>0</id>
+      <width>167</width>
+      <posX>559</posX>
+      <posY>256</posY>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!string.equals(#Trakt.User.Location,)</visible>
+    </control>
+    <control>
+      <description>Protected</description>
+      <id>0</id>
+      <label>#Trakt.Translation.Protected.Label</label>
+      <type>label</type>
+      <posX>377</posX>
+      <posY>281</posY>
+      <width>150</width>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!string.equals(#Trakt.User.Protected,)</visible>
+    </control>
+    <control>
+      <description>Protected Value</description>
+      <id>0</id>
+      <label>#(iif(eq(#Trakt.User.Protected,'false'),'#Trakt.Translation.No.Label','#Trakt.Translation.Yes.Label'))</label>
+      <type>label</type>
+      <posX>559</posX>
+      <posY>281</posY>
+      <width>230</width>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!string.equals(#Trakt.User.Protected,)</visible>
+    </control>
+    <control>
+      <description>Vip</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>377</posX>
+      <posY>332</posY>
+      <width>72</width>
+      <height>42</height>
+      <texture>traktVIP.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>string.equals(#Trakt.User.VIP,true)</visible>
+    </control>
+    <control>
+      <description>User About</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>437</posY>
+      <width>647</width>
+      <height>187</height>
+      <lineSpacing>0.92</lineSpacing>
+      <label>#Trakt.User.About</label>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>!string.equals(#Trakt.User.About,)+!string.equals(#Trakt.User.About,--)</visible>
+    </control>
+  </controls>
+</window>

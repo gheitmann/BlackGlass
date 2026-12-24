@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<window>
+
+  <id>112014</id>
+
+  <defaultcontrol>3</defaultcontrol>
+
+  <allowoverlay>yes</allowoverlay>
+
+  <controls>
+
+    <control>
+
+      <type>image</type>
+
+      <id>0</id>
+
+      <width>1280</width>
+
+      <height>720</height>
+
+      <texture>semi_trans_back_general_menu.png</texture>
+
+      <animation effect="fade" time="450">windowopen</animation>
+
+      <animation effect="fade" time="400">windowclose</animation>
+
+    </control>
+
+    <control>
+
+      <description>group element</description>
+
+      <type>group</type>
+
+      <animation effect="fade" time="250">WindowOpen</animation>
+
+      <animation effect="fade" time="0">WindowClose</animation>
+
+      <animation effect="slide" start="0,150" end="0,0" tween="quadratic" easing="in" time="200" delay="0">WindowOpen</animation>
+
+      <dimColor>ffffffff</dimColor>
+
+      <control>
+
+        <id>0</id>
+
+        <type>image</type>
+
+        <posX>383</posX>
+
+        <posY>263</posY>
+
+        <width>512</width>
+
+        <height>434</height>
+
+        <texture>context_background.png</texture>
+
+      </control>
+
+      <control>
+
+        <type>label</type>
+
+        <description>GFX-Heading "menu" text label</description>
+
+        <id>5</id>
+
+        <posX>-2000</posX>
+
+        <posY>141</posY>
+
+        <label>924</label>
+
+      </control>
+
+      <control>
+
+        <id>4</id>
+
+        <description>Heading text label</description>
+
+        <type>label</type>
+
+        <posX>453</posX>
+
+        <posY>315</posY>
+
+        <width>387</width>
+
+        <font>fontB12</font>
+
+        <textcolor>black</textcolor>
+
+        <label>181</label>
+
+      </control>
+
+      <control>
+
+        <id>3</id>
+
+        <description>options listcontrol</description>
+
+        <type>listcontrol</type>
+
+        <onleft>10</onleft>
+
+        <onright>10</onright>
+
+        <posX>427</posX>
+
+        <posY>360</posY>
+
+        <width>425</width>
+
+        <height>233</height>
+
+        <font>font12</font>
+
+        <font2>font2</font2>
+
+        <textcolor>black</textcolor>
+
+        <textcolor2>black</textcolor2>
+
+        <textcolor3>black</textcolor3>
+
+        <selectedColor>ff0000ff</selectedColor>
+
+        <textXOff2>350</textXOff2>
+
+        <textYOff2>11</textYOff2>
+
+        <spinPosX>486</spinPosX>
+
+        <spinPosY>553</spinPosY>
+
+        <textXOff>33</textXOff>
+
+        <textYOff>11</textYOff>
+
+        <textureFocus>context_item_selected.png</textureFocus>
+
+        <textureNoFocus>-</textureNoFocus>
+
+        <textureHeight>47</textureHeight>
+
+        <spaceBetweenItems>1</spaceBetweenItems>
+
+        <PinIconWidth>15</PinIconWidth>
+
+        <PinIconHeight>15</PinIconHeight>
+
+        <PinIconXOff>2000</PinIconXOff>
+
+        <PinIconYOff>15</PinIconYOff>
+
+        <unfocusedAlpha>150</unfocusedAlpha>
+
+      </control>
+
+      <control>
+
+        <type>button</type>
+
+        <description>Okay button</description>
+
+        <id>10</id>
+
+        <posX>430</posX>
+
+        <posY>577</posY>
+
+        <textXOff>47</textXOff>
+
+        <textYOff>0</textYOff>
+
+        <width>200</width>
+
+        <height>45</height>
+
+        <font>TitanLight14</font>
+
+        <textalign>center</textalign>
+
+        <textureFocus>dialog_yesno_red_button_focus.png</textureFocus>
+
+        <textureNoFocus>-</textureNoFocus>
+
+        <onleft>11</onleft>
+
+        <onright>11</onright>
+
+        <onup>3</onup>
+
+        <ondown>11</ondown>
+
+        <label>186</label>
+
+      </control>
+
+      <control>
+
+        <type>button</type>
+
+        <description>Cancel button</description>
+
+        <id>11</id>
+
+        <posX>640</posX>
+
+        <posY>577</posY>
+
+        <textXOff>47</textXOff>
+
+        <textYOff>0</textYOff>
+
+        <width>200</width>
+
+        <height>45</height>
+
+        <font>TitanLight14</font>
+
+        <textalign>center</textalign>
+
+        <textureFocus>dialog_yesno_black_button_focus.png</textureFocus>
+
+        <textureNoFocus>-</textureNoFocus>
+
+        <onleft>10</onleft>
+
+        <onright>3</onright>
+
+        <onup>3</onup>
+
+        <ondown>3</ondown>
+
+        <label>510</label>
+
+      </control>
+
+    </control>
+
+  </controls>
+
+</window>
+
+<!--Checksum:3b1e253ba00a22de4f6b6ee8b6e95e66-->

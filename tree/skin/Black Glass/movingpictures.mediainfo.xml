@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+	<!--            :: LISTVIEW ::            -->
+	<control>
+  	<description>Video resolution</description>
+    <type>image</type>
+    <id>0</id>
+		<posX>440</posX>
+		<posY>593</posY>
+    <width>61</width>
+    <height>40</height>
+    <texture>Logos\resolution\#MovingPictures.LocalMedia.videoresolution.png</texture>
+    <keepaspectratio>yes</keepaspectratio>
+ 		<visible>facadeview.list+Control.IsVisible(50)</visible>
+	  <animation effect="fade" time="250">WindowOpen</animation>
+	  <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+	<control>
+  	<description>Video codec</description>
+    <type>image</type>
+    <id>0</id>
+		<posX>493</posX>
+		<posY>593</posY>
+    <width>61</width>
+    <height>40</height>
+    <texture>Logos\video\#MovingPictures.LocalMedia.videocodec.png</texture>
+    <keepaspectratio>yes</keepaspectratio>
+ 		<visible>facadeview.list+Control.IsVisible(50)</visible>
+	  <animation effect="fade" time="250">WindowOpen</animation>
+	  <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+	<control>
+  	<description>Audio codec</description>
+    <type>image</type>
+    <id>0</id>
+		<posX>550</posX>
+		<posY>593</posY>
+    <width>61</width>
+    <height>40</height>
+    <texture>Logos\audio\#MovingPictures.LocalMedia.audiocodec.png</texture>
+    <keepaspectratio>yes</keepaspectratio>
+ 		<visible>facadeview.list+Control.IsVisible(50)</visible>
+	  <animation effect="fade" time="250">WindowOpen</animation>
+	  <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+	<control>
+  	<description>Audio channels</description>
+    <type>image</type>
+    <id>0</id>
+		<posX>603</posX>
+		<posY>593</posY>
+    <width>61</width>
+    <height>40</height>
+    <texture>Logos\audio\#MovingPictures.LocalMedia.audiochannels.png</texture>
+    <keepaspectratio>yes</keepaspectratio>
+ 		<visible>facadeview.list+Control.IsVisible(50)</visible>
+	  <animation effect="fade" time="250">WindowOpen</animation>
+	  <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+	<control>
+  	<description>Aspect ratio</description>
+    <type>image</type>
+    <id>0</id>
+		<posX>650</posX>
+		<posY>593</posY>
+    <width>61</width>
+    <height>40</height>
+    <texture>Logos\aspectratio\#MovingPictures.LocalMedia.videoaspectratio.png</texture>
+    <keepaspectratio>yes</keepaspectratio>
+ 		<visible>facadeview.list+Control.IsVisible(50)</visible>
+	  <animation effect="fade" time="250">WindowOpen</animation>
+	  <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+	<control>
+  	<description>Subtitle</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>710</posX>
+		<posY>600</posY>
+		<width>26</width>
+		<height>27</height>
+		<texture>Logos\#MovingPictures.LocalMedia.Subtitles.png</texture>
+ 		<visible>facadeview.list+Control.IsVisible(50)</visible>
+	  <animation effect="fade" time="250">WindowOpen</animation>
+	  <animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<!--            :: THUMBVIEW ::            -->
+	<control>
+  	<description>Video resolution</description>
+    <type>image</type>
+    <id>0</id>
+    <posX>139</posX>
+    <posY>587</posY>
+    <width>61</width>
+    <height>40</height>
+    <texture>Logos\resolution\#MovingPictures.LocalMedia.videoresolution.png</texture>
+    <keepaspectratio>yes</keepaspectratio>
+ 		<visible>[facadeview.smallicons | facadeview.largeicons]+Control.IsVisible(50)+string.equals(#skin.layout.movingpictures.thumbview,default)</visible>
+	  <animation effect="fade" time="250">WindowOpen</animation>
+	  <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+	<control>
+  	<description>Video codec</description>
+    <type>image</type>
+    <id>0</id>
+    <posX>193</posX>
+    <posY>587</posY>
+    <width>61</width>
+    <height>40</height>
+    <texture>Logos\video\#MovingPictures.LocalMedia.videocodec.png</texture>
+    <keepaspectratio>yes</keepaspectratio>
+ 		<visible>[facadeview.smallicons | facadeview.largeicons]+Control.IsVisible(50)+string.equals(#skin.layout.movingpictures.thumbview,default)</visible>
+	  <animation effect="fade" time="250">WindowOpen</animation>
+	  <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+	<control>
+  	<description>Audio codec</description>
+    <type>image</type>
+    <id>0</id>
+   	<posX>251</posX>
+    <posY>587</posY>
+    <width>61</width>
+    <height>40</height>
+    <texture>Logos\audio\#MovingPictures.LocalMedia.audiocodec.png</texture>
+    <keepaspectratio>yes</keepaspectratio>
+ 		<visible>[facadeview.smallicons | facadeview.largeicons]+Control.IsVisible(50)+string.equals(#skin.layout.movingpictures.thumbview,default)</visible>
+	  <animation effect="fade" time="250">WindowOpen</animation>
+	  <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+	<control>
+  	<description>Audio channels</description>
+    <type>image</type>
+    <id>0</id>
+   	<posX>304</posX>
+    <posY>587</posY>
+    <width>61</width>
+    <height>40</height>
+    <texture>Logos\audio\#MovingPictures.LocalMedia.audiochannels.png</texture>
+    <keepaspectratio>yes</keepaspectratio>
+ 		<visible>[facadeview.smallicons | facadeview.largeicons]+Control.IsVisible(50)+string.equals(#skin.layout.movingpictures.thumbview,default)</visible>
+	  <animation effect="fade" time="250">WindowOpen</animation>
+	  <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+	<control>
+  	<description>Aspect ratio</description>
+    <type>image</type>
+    <id>0</id>
+   	<posX>351</posX>
+    <posY>587</posY>
+    <width>61</width>
+    <height>40</height>
+    <texture>Logos\aspectratio\#MovingPictures.LocalMedia.videoaspectratio.png</texture>
+    <keepaspectratio>yes</keepaspectratio>
+ 		<visible>[facadeview.smallicons | facadeview.largeicons]+Control.IsVisible(50)+string.equals(#skin.layout.movingpictures.thumbview,default)</visible>
+	  <animation effect="fade" time="250">WindowOpen</animation>
+	  <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+	<control>
+  	<description>Subtitle</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>411</posX>
+		<posY>596</posY>
+		<width>26</width>
+		<height>27</height>
+		<texture>Logos\#MovingPictures.LocalMedia.Subtitles.png</texture>
+ 		<visible>[facadeview.smallicons | facadeview.largeicons]+Control.IsVisible(50)+string.equals(#skin.layout.movingpictures.thumbview,default)</visible>
+	  <animation effect="fade" time="250">WindowOpen</animation>
+	  <animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	</controls>
+</window>

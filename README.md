@@ -8,14 +8,17 @@ Basic Home tile wall, a theme folder (Xmas) and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Version | 2.8.1.999 (port) |
-| Package | `BlackGlass-2.8.1.999-MP139.mpe1`, 66,114,243 bytes, 2,537 files |
+| Version | 2.8.2.0 (port) |
+| Package | `BlackGlass-2.8.2.0-MP139.mpe1`, 74,257,760 bytes, 2,845 files |
 | Resolution | Original 1280x720 skin layout (scaled by the MediaPortal 1.39 skin engine) |
-| Static audit | 417 XML, 0 parse errors, 0 missing imports, 0 blocking issues, 0 unknown fonts; 73 unresolved texture names are plugin-provided (MediaBrowser, MyFilms, MyTorrents, Argus/TV plugins) |
+| Static audit | 551 root XML, 0 parse errors; the 134 ingested plugin XML parse and resolve all imports (0 unresolved); plugin textures remain plugin-provided |
 | Client test | x64 and x86: `Main: Skin is Black Glass using theme Skin default`; Basic Home renders the 7x3 curved tile wall with header logo, clock/date and selected `TV` label; Xmas theme renders on x64 (`using theme Xmas`) |
+| Plugin sweep | x64 and x86, skin package alone: 56/56 plugin windows open, 0 skin errors |
 
 ## Changes
 
+- Owns the plugin layouts: 308 plugin window layouts and media that plugin packages used to install into the Black Glass folder are now shipped by the skin package (444 plugin payload entries in the plugin manifests: 27 were already present, 109 divergent existing files were kept).
+- `movingpictures.xml`, `TVSeries.xml`, `mvCentral.xml` and `myLyrics.xml` adopted the plugins' invisible compatibility stub controls; the existing Black Glass designs were kept.
 - Restored the missing kernel includes `common.time.xml`, `common.settings.xml`
   and `common.overlay.xml` from MediaPortal 1.39 (fonts mapped to Black Glass
   fonts, missing textures copied from 1.39 assets).
@@ -41,6 +44,13 @@ Basic Home tile wall, a theme folder (Xmas) and plugin window skins.
 - Plugin windows whose plugins are not installed in the test client are
   documented as plugin-provided; the UI tests cover the Basic Home and Xmas
   themes only.
+- Plugin packages for FritzBox, MPEIPlugin, MyEmulators, MyPrograms, PowerControl,
+  ScreenControl, ShowTimes, VolumeControl and WorldClock log missing control ids
+  against Black Glass's own older layouts (`FritzManager.xml:4711`,
+  `myextensions2.xml:9-11`, `myEmulators.xml:9,101-110`, `myprograms.xml:3`,
+  `PowerControl.xml:5`, `ScreenControl.xml:3-4`, `ShowTimesGUI.xml:51-53,55,56`,
+  `VolumeControl.xml:6-7`, `WorldClock.xml:4-6`). Those plugin packages must keep
+  their own layouts until the Black Glass layouts define the controls.
 - Black Glass HD, Black Glass Nova and Black Glass Nova HD are ported in
   separate repositories: [BlackGlassHD](https://github.com/gheitmann/BlackGlassHD),
   [BlackGlassNova](https://github.com/gheitmann/BlackGlassNova) and
@@ -49,6 +59,6 @@ Basic Home tile wall, a theme folder (Xmas) and plugin window skins.
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`BlackGlass-2.8.1.999-MP139.mpe1`, then select Black Glass in the skin settings.
+`BlackGlass-2.8.2.0-MP139.mpe1`, then select Black Glass in the skin settings.
 
 Origin and licence: see `NOTICE.md`.

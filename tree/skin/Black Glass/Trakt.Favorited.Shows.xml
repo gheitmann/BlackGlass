@@ -1,0 +1,515 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>87704</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#Fanart.1:#Trakt.FavoritedShows.Fanart.1</define>
+  <define>#Fanart.2:#Trakt.FavoritedShows.Fanart.2</define>
+  <define>#header.label:#Trakt.Translation.FavoritedShows.Label</define>
+  <controls>
+    <!-- #fanarthandler.show.genres.selected -->
+    <control>
+      <description>DEFAULT BACKGROUND</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>background.png</texture>
+      <shouldCache>true</shouldCache>
+    </control>
+    <import>Trakt.Common.Fanart.xml</import>
+    <!--            :: BACKGROUNDS ::           	 -->
+    <control>
+      <description>background listview</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>fanart_overlay.png</texture>
+      <visible>!Control.IsVisible(51)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>background listview</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>7</posX>
+      <posY>168</posY>
+      <width>1269</width>
+      <height>527</height>
+      <texture>panel_list.png</texture>
+      <visible>facadeview.list + Control.IsVisible(50)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>background thumbs</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>7</posX>
+      <posY>168</posY>
+      <width>1269</width>
+      <height>527</height>
+      <texture>panel_tvseries_widebanner.6x2.png</texture>
+      <visible>[facadeview.smallicons | facadeview.largeicons] + Control.IsVisible(50)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>filmstrip overlay</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>186</posY>
+      <width>1280</width>
+      <height>534</height>
+      <texture>filmstrip_overlay.png</texture>
+      <visible>[facadeview.filmstrip | facadeview.coverflow] + Control.IsVisible(50)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>filmstrip overlay</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>35</posX>
+      <posY>639</posY>
+      <width>1213</width>
+      <height>56</height>
+      <texture>BasicHomeSubBG.png</texture>
+      <visible>[facadeview.filmstrip | facadeview.coverflow] + Control.IsVisible(50)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <type>image</type>
+      <posX>44</posX>
+      <posY>23</posY>
+      <width>41</width>
+      <height>40</height>
+      <texture>icon_movies.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <import>common.time.xml</import>
+    <control>
+      <description>Period</description>
+      <type>label</type>
+      <label>#Trakt.FavoritedShows.Period</label>
+      <id>0</id>
+      <posX>96</posX>
+      <posY>63</posY>
+      <width>733</width>
+      <align>left</align>
+      <textcolor>FFFFFFFF</textcolor>
+      <font>TitanLight12</font>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <!--            :: Count ::            -->
+    <control>
+      <description>Show Count</description>
+      <type>label</type>
+      <label>#Trakt.Translation.Shows.Label: #itemcount</label>
+      <id>0</id>
+      <posX>64</posX>
+      <posY>665</posY>
+      <align>left</align>
+      <font>TitanLight12</font>
+      <textcolor>000000</textcolor>
+      <visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow] + control.isvisible(50)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!--            :: Listview Lines ::            -->
+    <control>
+      <description>List Lines</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>815</posX>
+      <posY>257</posY>
+      <width>405</width>
+      <height>337</height>
+      <texture>list_lines.png</texture>
+      <visible>facadeview.list + control.isvisible(50)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <control>
+        <type>facadeview</type>
+        <id>50</id>
+        <control>
+          <description>Movie List</description>
+          <type>listcontrol</type>
+          <id>50</id>
+          <onleft>2</onleft>
+          <onright>2</onright>
+          <scrollOffset>1</scrollOffset>
+          <posX>777</posX>
+          <posY>221</posY>
+          <height>467</height>
+          <width>465</width>
+          <textXOff>29</textXOff>
+          <textXOff2>433</textXOff2>
+          <textureHeight>36</textureHeight>
+          <textureFocus>listcontrol_item_selected.png</textureFocus>
+          <textureNoFocus>-</textureNoFocus>
+          <dimColor>ffffffff</dimColor>
+          <spinPosX>1219</spinPosX>
+          <spinPosY>667</spinPosY>
+        </control>
+        <control>
+          <description>Filmstrip view</description>
+          <type>filmstrip</type>
+          <dimColor>90ffffff</dimColor>
+          <id>50</id>
+          <scrollOffset>3</scrollOffset>
+          <folderPrefix></folderPrefix>
+          <folderSuffix></folderSuffix>
+          <posX>87</posX>
+          <posY>397</posY>
+          <width>1133</width>
+          <height>227</height>
+          <onup>2</onup>
+          <ondown>2</ondown>
+          <onleft>50</onleft>
+          <onright>50</onright>
+          <thumbWidth>153</thumbWidth>
+          <thumbHeight>218</thumbHeight>
+          <thumbPosX>0</thumbPosX>
+          <thumbPosY>0</thumbPosY>
+          <itemWidth>160</itemWidth>
+          <itemHeight>218</itemHeight>
+          <textureWidth>153</textureWidth>
+          <textureHeight>218</textureHeight>
+          <textYOff>-2000</textYOff>
+          <imageFolderFocus>-</imageFolderFocus>
+          <frame>-</frame>
+          <frameFocus>-</frameFocus>
+          <background>-</background>
+          <thumbs flipY="true" diffuse="Thumb_Mask_test.png" mask="filmstrip_mask.png"></thumbs>
+          <showFrame>yes</showFrame>
+          <showFolder>no</showFolder>
+          <showBackGround>no</showBackGround>
+          <showInfoImage>no</showInfoImage>
+          <scrollbarBackground>scrollbar_bg_hor.png</scrollbarBackground>
+          <scrollbarLeft>scrollbar_left_hor.png</scrollbarLeft>
+          <scrollbarRight>scrollbar_right_hor.png</scrollbarRight>
+          <scrollbarWidth>478</scrollbarWidth>
+          <scrollbarHeight>5</scrollbarHeight>
+          <scrollbarYOff>375</scrollbarYOff>
+          <keepaspectratio>no</keepaspectratio>
+          <thumbAnimation effect="zoom" acceleration="-2" start="100,100" reversible="false" end="120,120" center="0,880" time="200">focus</thumbAnimation>
+          <thumbAnimation effect="zoom" start="120,120" reversible="false" end="100,100" center="0,880" time="100">unfocus</thumbAnimation>
+        </control>
+        <control>
+          <description>Thumbnail Panel</description>
+          <type>thumbnailpanel</type>
+          <id>50</id>
+          <posX>503</posX>
+          <posY>228</posY>
+          <width>767</width>
+          <height>467</height>
+          <folderPrefix></folderPrefix>
+          <folderSuffix></folderSuffix>
+          <onleft>2</onleft>
+          <onright>2</onright>
+          <itemWidth>92</itemWidth>
+          <itemHeight>131</itemHeight>
+          <textureWidth>92</textureWidth>
+          <textureHeight>131</textureHeight>
+          <thumbWidth>85</thumbWidth>
+          <thumbHeight>124</thumbHeight>
+          <thumbPosX>4</thumbPosX>
+          <thumbPosY>3</thumbPosY>
+          <itemWidthBig>214</itemWidthBig>
+          <itemHeightBig>304</itemHeightBig>
+          <thumbWidthBig>204</thumbWidthBig>
+          <thumbHeightBig>294</thumbHeightBig>
+          <textureWidthBig>216</textureWidthBig>
+          <textureHeightBig>304</textureHeightBig>
+          <thumbPosXBig>6</thumbPosXBig>
+          <thumbPosYBig>5</thumbPosYBig>
+          <zoomXPixels>0</zoomXPixels>
+          <zoomYPixels>0</zoomYPixels>
+          <hideUnfocusTexture>no</hideUnfocusTexture>
+          <keepaspectratio>no</keepaspectratio>
+          <renderFocusText>no</renderFocusText>
+          <renderUnfocusText>no</renderUnfocusText>
+          <frameNoFocus>-</frameNoFocus>
+          <frameFocus>video_thumb_focus.png</frameFocus>
+          <textureMask></textureMask>
+          <shadowAngle>90</shadowAngle>
+          <shadowDistance>50</shadowDistance>
+          <thumbZoom>no</thumbZoom>
+          <spinPosX>1219</spinPosX>
+          <spinPosY>667</spinPosY>
+          <unfocusedAlpha>100</unfocusedAlpha>
+        </control>
+        <control>
+          <description>Cover Flow view</description>
+          <type>coverflow</type>
+          <colordiffuse>90ffffff</colordiffuse>
+          <dimColor>90ffffff</dimColor>
+          <id>50</id>
+          <onup>2</onup>
+          <ondown>2</ondown>
+          <onleft>50</onleft>
+          <onright>50</onright>
+          <posX>0</posX>
+          <posY>397</posY>
+          <width>1280</width>
+          <height>227</height>
+          <selectedCard>0</selectedCard>
+          <cardWidth>238</cardWidth>
+          <cardHeight>340</cardHeight>
+          <angle>55</angle>
+          <sideShift>150</sideShift>
+          <sideGap>120</sideGap>
+          <sideDepth>110</sideDepth>
+          <offsetY>0</offsetY>
+          <selectedOffsetY>0</selectedOffsetY>
+          <speed>10</speed>
+          <showFrame>yes</showFrame>
+          <frame>-</frame>
+          <frameFocus>-</frameFocus>
+          <keepaspectratio>no</keepaspectratio>
+          <frameWidth>238</frameWidth>
+          <frameHeight>340</frameHeight>
+          <spinSpeed>8</spinSpeed>
+          <unfocusedAlpha>FF</unfocusedAlpha>
+          <folderPrefix></folderPrefix>
+          <folderSuffix></folderSuffix>
+          <font1>font13</font1>
+          <font2>font11</font2>
+          <label1>#title</label1>
+          <label2>#genre</label2>
+          <textColor>FFFFFFFF</textColor>
+          <remoteColor>FFFF0000</remoteColor>
+          <playedColor>FFA0D0FF</playedColor>
+          <downloadColor>FF00FF00</downloadColor>
+          <selectedColor>FFFFFFFF</selectedColor>
+          <shadowAngle>45</shadowAngle>
+          <shadowDistance>1</shadowDistance>
+          <shadowColor>FF000000</shadowColor>
+          <label1YOff>1430</label1YOff>
+          <label2YOff>1390</label2YOff>
+          <pageSize>5</pageSize>
+          <scrollbarBackground>scrollbar_bg_hor.png</scrollbarBackground>
+          <scrollbarLeft>scrollbar_left_hor.png</scrollbarLeft>
+          <scrollbarRight>scrollbar_right_hor.png</scrollbarRight>
+          <scrollbarWidth>478</scrollbarWidth>
+          <scrollbarHeight>5</scrollbarHeight>
+          <scrollbarYOff>375</scrollbarYOff>
+          <cards flipY="true" diffuse="Thumb_Mask_test.png" mask="filmstrip_mask.png"></cards>
+        </control>
+      </control>
+    </control>
+    <!--            :: HIDDEN MENU ::           	 -->
+    <control>
+      <id>1</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>293</posY>
+      <width>43</width>
+      <height>133</height>
+      <texture>hiddenmenu_tab.png</texture>
+      <visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons]+Control.HasFocus(50) + !string.contains(#Titan.HiddenMenu, false)</visible>
+      <animation effect="slide" start="-60,0" end="0,0" tween="quadratic" easing="in" time="250" delay="400">WindowOpen</animation>
+      <animation effect="slide" start="0,0" end="-60,0" tween="quadratic" easing="in" time="250" delay="100">WindowClose</animation>
+    </control>
+    <control>
+      <id>1</id>
+      <type>image</type>
+      <posX>572</posX>
+      <posY>0</posY>
+      <texture>hiddenmenu_tab_up.png</texture>
+      <visible>[facadeview.filmstrip | facadeview.coverflow] + Control.HasFocus(50) + !string.contains(#Titan.HiddenMenu, false)</visible>
+      <animation effect="slide" start="0,-60" end="0,0" tween="quadratic" easing="in" time="250" delay="400">WindowOpen</animation>
+      <animation effect="slide" start="0,0" end="0,-60" tween="quadratic" easing="in" time="250" delay="100">WindowClose</animation>
+    </control>
+    <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>3</defaultcontrol>
+      <onexit>50</onexit>
+      <dimColor>00ffffff</dimColor>
+      <buttonX>-460</buttonX>
+      <buttonY>103</buttonY>
+      <buttonwidth>333</buttonwidth>
+      <buttonheight>720</buttonheight>
+      <control>
+        <type>image</type>
+        <id>0</id>
+        <width>1280</width>
+        <height>720</height>
+        <texture>semi_trans_back_hidden_menu.png</texture>
+        <visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+        <animation effect="fade" time="450">visible</animation>
+        <animation effect="fade" time="400">hidden</animation>
+      </control>
+      <control>
+        <type>image</type>
+        <id>0</id>
+        <posY>0</posY>
+        <posX>0</posX>
+        <width>408</width>
+        <height>716</height>
+        <texture>menu_bg.png</texture>
+        <visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+        <animation effect="fade" time="0">WindowClose</animation>
+        <animation effect="slide" start="-150,0" time="100">visible</animation>
+        <animation effect="fade" time="50">visible</animation>
+        <animation effect="fade" time="0">hidden</animation>
+      </control>
+      <control>
+        <description>Menu label</description>
+        <type>label</type>
+        <id>1</id>
+        <posX>77</posX>
+        <posY>67</posY>
+        <label>924</label>
+        <font>fontB16</font>
+        <textcolor>393939</textcolor>
+        <visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+        <animation effect="fade" time="0">WindowClose</animation>
+        <animation effect="slide" start="-150,0" time="100">visible</animation>
+        <animation effect="fade" time="50">visible</animation>
+        <animation effect="fade" time="0">hidden</animation>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group element</description>
+        <visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+        <animation effect="fade" time="0">WindowClose</animation>
+        <animation effect="slide" start="-150,0" time="100">visible</animation>
+        <animation effect="fade" time="50">visible</animation>
+        <animation effect="fade" time="0">hidden</animation>
+        <posX>35</posX>
+        <posY>103</posY>
+        <layout>StackLayout(0, Vertical, true)</layout>
+        <control>
+          <description>Change Layout</description>
+          <type>button</type>
+          <id>2</id>
+          <textureFocus>hiddenmenu_item_selected.png</textureFocus>
+          <textureNoFocus>-</textureNoFocus>
+          <width>333</width>
+          <height>46</height>
+          <textXOff>41</textXOff>
+          <textYOff>11</textYOff>
+          <label>-</label>
+          <onright>50</onright>
+          <onup>12</onup>
+        </control>
+        <control>
+          <description>Sort</description>
+          <type>sortbutton</type>
+          <id>8</id>
+          <label>-</label>
+          <textureFocus>hiddenmenu_item_selected.png</textureFocus>
+          <textureNoFocus>-</textureNoFocus>
+          <width>333</width>
+          <height>46</height>
+          <textXOff>41</textXOff>
+          <textYOff>11</textYOff>
+          <offsetSortButtonX>421</offsetSortButtonX>
+          <offsetSortButtonY>27</offsetSortButtonY>
+          <onright>50</onright>
+          <onleft>50</onleft>
+        </control>
+        <control>
+          <description>Time Period</description>
+          <type>button</type>
+          <id>13</id>
+          <label>-</label>
+          <textureFocus>hiddenmenu_item_selected.png</textureFocus>
+          <textureNoFocus>-</textureNoFocus>
+          <width>333</width>
+          <height>46</height>
+          <textXOff>41</textXOff>
+          <textYOff>11</textYOff>
+          <offsetSortButtonX>421</offsetSortButtonX>
+          <offsetSortButtonY>27</offsetSortButtonY>
+          <onright>50</onright>
+          <onleft>50</onleft>
+        </control>
+        <control>
+          <description>Hide Watched</description>
+          <type>checkbutton</type>
+          <id>9</id>
+          <width>333</width>
+          <height>46</height>
+          <textureFocus>hiddenmenu_item_selected.png</textureFocus>
+          <textureNoFocus>-</textureNoFocus>
+          <textcolorNoFocus>ff393939</textcolorNoFocus>
+          <label>#Trakt.Translation.HideWatched.Label</label>
+          <onright>50</onright>
+          <onleft>50</onleft>
+          <textXOff>41</textXOff>
+          <textYOff>11</textYOff>
+        </control>
+        <control>
+          <description>Hide Watchlisted</description>
+          <type>checkbutton</type>
+          <id>10</id>
+          <width>333</width>
+          <height>46</height>
+          <textureFocus>hiddenmenu_item_selected.png</textureFocus>
+          <textureNoFocus>-</textureNoFocus>
+          <textcolorNoFocus>ff393939</textcolorNoFocus>
+          <label>#Trakt.Translation.HideWatchlisted.Label</label>
+          <onright>50</onright>
+          <onleft>50</onleft>
+          <textXOff>41</textXOff>
+          <textYOff>11</textYOff>
+        </control>
+        <control>
+          <description>Hide Collected</description>
+          <type>checkbutton</type>
+          <id>11</id>
+          <width>333</width>
+          <height>46</height>
+          <textureFocus>hiddenmenu_item_selected.png</textureFocus>
+          <textureNoFocus>-</textureNoFocus>
+          <textcolorNoFocus>ff393939</textcolorNoFocus>
+          <label>#Trakt.Translation.HideCollected.Label</label>
+          <onright>50</onright>
+          <onleft>50</onleft>
+          <textXOff>41</textXOff>
+          <textYOff>11</textYOff>
+        </control>
+        <control>
+          <description>Hide Rated</description>
+          <type>checkbutton</type>
+          <id>12</id>
+          <width>333</width>
+          <height>46</height>
+          <textureFocus>hiddenmenu_item_selected.png</textureFocus>
+          <textureNoFocus>-</textureNoFocus>
+          <textcolorNoFocus>ff393939</textcolorNoFocus>
+          <label>#Trakt.Translation.HideRated.Label</label>
+          <ondown>2</ondown>
+          <onright>50</onright>
+          <onleft>50</onleft>
+          <textXOff>41</textXOff>
+          <textYOff>11</textYOff>
+        </control>
+      </control>
+    </control>
+    <import>Trakt.Common.Shows.xml</import>
+    <import>common.overlay.xml</import>
+  </controls>
+</window>

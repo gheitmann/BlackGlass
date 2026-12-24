@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>99555</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <define>#header.label:#importer.header</define>
+  <define>#useSelectedFanart:Yes</define>
+  <define>#useRandomMoviesUserFanart:Yes</define>
+  <define>#useRandomMoviesScraperFanart:Yes</define>
+
+  <controls>
+ 
+    <!--            :: BACKGROUNDS ::              -->
+    
+    <import>common.default.background.xml</import>
+
+    <import>MyVideoImporter.fanart.xml</import>
+
+    <import>common.default.background.overlay.xml</import>
+
+    <!-- Main -->
+
+    <import>MyVideoImporter.window.xml</import>
+
+    <control>
+      <id>0</id>
+      <type>image</type>
+      <posX>44</posX>
+      <posY>26</posY>
+      <width>40</width>
+      <height>37</height>
+      <texture>icon_movies.png</texture>
+      <visible>control.isvisible(50)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+  
+    <control>
+      <id>0</id>
+      <type>label</type>
+      <posX>96</posX>
+      <posY>25</posY>
+      <width>570</width>
+      <font>TitanLight22</font>
+      <textcolor>ffffff</textcolor>
+      <label>#header.label</label>
+      <align>left</align>
+      <visible>control.IsVisible(50)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <import>common.time.xml</import>
+  
+	<!--            :: LISTVIEW ::            -->
+
+	<!--            :: INFO LABELS ::            -->
+	
+    <!-- Grabber info -->
+
+	<control>
+		<description>Status Label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>70</posX>
+		<posY>230</posY>
+		<label>#(string.rtrim(L(126),' :'))</label>
+		<visible>[facadeview.list|facadeview.playlist]+Control.IsVisible(50)+!string.equals(#importer.hasmediainfo,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Status Value</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>220</posX>
+		<posY>230</posY>
+		<label>#importer.textstatus</label>
+		<width>253</width>
+		<visible>[facadeview.list|facadeview.playlist]+Control.IsVisible(50)+!string.equals(#importer.hasmediainfo,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<control>
+		<description>File Label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>70</posX>
+		<posY>257</posY>
+		<label>#(string.rtrim(L(863),' :'))</label>
+		<visible>[facadeview.list|facadeview.playlist]+Control.IsVisible(50)+!string.equals(#importer.hasmediainfo,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+	
+	<control>
+		<description>File Value</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<!--posX>330</posX>
+		<posY>257</posY>
+		<width>380</width-->
+		<posX>70</posX>
+		<posY>283</posY>
+		<width>403</width>
+		<label>#importer.file</label>
+		<visible>[facadeview.list|facadeview.playlist]+Control.IsVisible(50)+!string.equals(#importer.hasmediainfo,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<control>
+		<description>Progress Label</description>
+		<type>label</type>
+		<id>0</id>
+		<!--posX>105</posX>
+		<posY>423</posY-->
+		<posX>70</posX>
+		<posY>310</posY>
+		<label>#(string.rtrim(L(8033),' :'))</label>
+		<visible>[facadeview.list|facadeview.playlist]+Control.IsVisible(50)+!string.equals(#importer.hasmediainfo,true)+!string.equals(#importer.progress,)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+	
+	<control>
+		<description>Progress Value</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<!--posX>330</posX>
+		<posY>282</posY>
+		<width>380</width-->
+		<posX>70</posX>
+		<posY>337</posY>
+		<width>403</width>
+		<label>#importer.progress</label>
+		<visible>[facadeview.list|facadeview.playlist]+Control.IsVisible(50)+!string.equals(#importer.hasmediainfo,true)+!string.equals(#importer.progress,)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<control>
+		<description>Progress Label</description>
+		<type>label</type>
+		<id>0</id>
+		<!--posX>105</posX>
+		<posY>461</posY-->
+		<posX>70</posX>
+		<posY>363</posY>
+		<label>Grabber</label>
+		<visible>[facadeview.list|facadeview.playlist]+Control.IsVisible(50)+!string.equals(#importer.hasmediainfo,true)+!string.equals(#importer.grabber.title,)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+	
+	<control>
+		<description>Progress Value</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<!--posX>330</posX>
+		<posY>307</posY>
+		<width>380</width-->
+		<posX>70</posX>
+		<posY>390</posY>
+		<width>403</width>
+		<label>#importer.grabber.title (#importer.grabber.year)</label>
+		<visible>[facadeview.list|facadeview.playlist]+Control.IsVisible(50)+!string.equals(#importer.hasmediainfo,true)+!string.equals(#importer.grabber.title,)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<control>
+		<description>IMDB Label</description>
+		<type>label</type>
+		<id>0</id>
+		<!--posX>105</posX>
+		<posY>499</posY-->
+		<posX>70</posX>
+		<posY>417</posY>
+		<label>IMDB</label>
+		<visible>[facadeview.list|facadeview.playlist]+Control.IsVisible(50)+!string.equals(#importer.hasmediainfo,true)+!string.equals(#importer.grabber.imdbtitle,)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+	
+	<control>
+		<description>IMDB Value</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<!--posX>330</posX>
+		<posY>333</posY>
+		<width>380</width-->
+		<posX>70</posX>
+		<posY>443</posY>
+		<width>403</width>
+		<label>#importer.grabber.imdbtitle (#importer.grabber.imdbyear) #importer.grabber.imdbid</label>
+		<visible>[facadeview.list|facadeview.playlist]+Control.IsVisible(50)+!string.equals(#importer.hasmediainfo,true)+!string.equals(#importer.grabber.imdbtitle,)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<control>
+		<description>Fuzzy Label</description>
+		<type>label</type>
+		<id>0</id>
+		<!--posX>105</posX>
+		<posY>538</posY-->
+		<posX>70</posX>
+		<posY>470</posY>
+		<label>Fuzzy match</label>
+		<visible>[facadeview.list|facadeview.playlist]+Control.IsVisible(50)+!string.equals(#importer.hasmediainfo,true)+!string.equals(#importer.grabber.distance,)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+	
+	<control>
+		<description>Fuzzy Value</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<!--posX>370</posX>
+		<posY>359</posY>
+		<width>380</width-->
+		<posX>247</posX>
+		<posY>470</posY>
+		<width>253</width>
+		<label>#importer.grabber.distance</label>
+		<visible>[facadeview.list|facadeview.playlist]+Control.IsVisible(50)+!string.equals(#importer.hasmediainfo,true)+!string.equals(#importer.grabber.distance,)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<control>
+		<description>Fuzzy Icon</description>
+		<type>image</type>
+		<id>0</id>
+		<!--posX>320</posX>
+		<posY>534</posY-->
+		<posX>213</posX>
+		<posY>467</posY>
+		<width>33</width>
+		<height>33</height>
+                <keepaspectratio>yes</keepaspectratio>
+		<texture>#(switch(eq(#importer.grabber.nearest,'true'),'importer_COMPLETE.png',eq(1,1),'importer_NONE.png'))</texture>
+		<visible>[facadeview.list|facadeview.playlist]+Control.IsVisible(50)+!string.equals(#importer.hasmediainfo,true)+!string.equals(#importer.grabber.distance,)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+    <!-- Movie info -->
+
+	<control>
+		<description>Release Date Label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>70</posX>
+		<posY>230</posY>
+		<label>#(string.rtrim(L(172),' :'))</label>
+		<visible>[facadeview.list|facadeview.playlist]+Control.IsVisible(50)+string.equals(#importer.hasmediainfo,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Release Date Value</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>220</posX>
+		<posY>230</posY>
+		<label>#year</label>
+		<width>253</width>
+		<visible>[facadeview.list|facadeview.playlist]+Control.IsVisible(50)+string.equals(#importer.hasmediainfo,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+	<control>
+		<description>Genre Label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>70</posX>
+		<posY>257</posY>
+		<label>#(string.rtrim(L(135),' :'))</label>
+		<visible>[facadeview.list|facadeview.playlist]+Control.IsVisible(50)+string.equals(#importer.hasmediainfo,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+	
+	<control>
+		<description>Genre Value</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<posX>220</posX>
+		<posY>257</posY>
+		<label>#genre</label>
+		<width>253</width>
+		<visible>[facadeview.list|facadeview.playlist]+Control.IsVisible(50)+string.equals(#importer.hasmediainfo,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+	
+	<control>
+		<description>Director Label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>70</posX>
+		<posY>279</posY>
+		<label>#(string.rtrim(L(199),' :'))</label>
+		<visible>[facadeview.list|facadeview.playlist]+Control.IsVisible(50)+string.equals(#importer.hasmediainfo,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+	
+	<control>
+		<description>Director Value</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<posX>220</posX>
+		<posY>279</posY>
+		<width>253</width>
+		<label>#director</label>
+		<visible>[facadeview.list|facadeview.playlist]+Control.IsVisible(50)+string.equals(#importer.hasmediainfo,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+	   
+	<control>
+		<description>Plot</description>
+		<type>textboxscrollup</type>
+		<id>1025</id>
+		<posX>70</posX>
+		<posY>307</posY>
+		<height>333</height>
+		<width>400</width>
+		<label>#plotoutline</label>
+		<onleft>1026</onleft>
+		<onright>1026</onright>
+		<onup>1026</onup>
+		<ondown>1026</ondown>
+		<seperator>---------------------------------------------------------------------------------------------------------</seperator>
+		<visible>[facadeview.list|facadeview.playlist]+Control.IsVisible(50)+string.equals(#importer.hasmediainfo,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	
+    <!-- Common -->
+
+    <import>MyVideoImporter.facade.xml</import>  
+    <import>MyVideoImporter.hiddenmenu.xml</import>
+    <import>common.overlay.xml</import>
+  </controls>
+</window>

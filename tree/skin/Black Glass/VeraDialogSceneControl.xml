@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+
+<window>
+  <id>1975</id>
+  <defaultcontrol>11</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <width>1280</width>
+      <height>720</height>
+      <texture>black.png</texture>
+      <colordiffuse>40ffffff</colordiffuse>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>294</posX>
+        <posY>197</posY>
+        <width>693</width>
+        <height>453</height>
+      <texture>context_background.png</texture>
+    </control>
+    <control>
+        <type>label</type>
+        <id>4</id>
+        <description>Heading text label</description>
+        <type>label</type>
+        <posX>373</posX>
+        <posY>257</posY>
+	<width>547</width>
+        <font>font22</font>
+        <textcolor>ff393939</textcolor>
+    </control>
+
+    <control>
+      <description>Exit button</description>
+      <type>button</type>
+      <id>2</id>
+      <posX>860</posX>
+      <posY>240</posY>
+      <width>93</width>
+      <height>67</height>
+      <textureFocus>topbar_exit_focus.png</textureFocus>
+      <textureNoFocus>topbar_exit.png</textureNoFocus>
+      <label>-</label>
+      <onleft>11</onleft>
+      <onright>11</onright>
+      <onup>11</onup>
+      <ondown>11</ondown>
+    </control>
+  
+    <control>
+       <type>image</type>
+        <id>5</id>
+	<posX>800</posX>
+	<posY>307</posY> 
+	<width>113</width>
+        <height>113</height>
+	<texture>hover_my videos.png</texture>
+   </control>
+
+    <control>
+      <description>text label</description>
+      <type>label</type>
+      <id>6</id>
+      <posX>373</posX>
+      <posY>320</posY>
+      <label>Dit is een label!!!</label>
+      <textcolor>FF393939</textcolor>
+      <font>TitanLight12</font>
+    </control>
+    <control>
+      <type>image</type>
+      <id>30</id>
+      <posX>373</posX>
+      <posY>453</posY>
+      <width>20</width>
+      <height>20</height>
+      <texture></texture>
+      <visible>no</visible>
+    </control>
+ 
+    <control>
+      <description>commment label</description>
+      <type>label</type>
+      <id>31</id>
+      <posX>403</posX>
+      <posY>452</posY>
+      <label>comment</label>
+      <textcolor>FF393939</textcolor>
+      <font>TitanLight12</font>
+    </control>
+
+    <control>
+      <description>Run button</description>
+      <type>button</type>
+      <id>11</id>
+      <posX>560</posX>
+      <posY>520</posY>
+      <textXOff>21</textXOff>
+      <textYOff>4</textYOff>
+      <width>160</width>
+      <height>33</height>
+      <textcolor>ff000000</textcolor>
+      <textcolorNoFocus>ff393939</textcolorNoFocus>
+      <textureFocus>button_music_info_focus.png</textureFocus>
+      <textureNoFocus>button_music_info_nofocus.png</textureNoFocus>
+      <label>Run</label>
+      <textalign>center</textalign>
+      <textvalign>middle</textvalign>
+      <onleft>2</onleft>
+      <onright>2</onright>
+      <onup>2</onup>
+      <ondown>2</ondown>
+    </control>
+  </controls>
+</window>
