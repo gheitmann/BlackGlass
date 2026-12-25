@@ -706,5 +706,126 @@
 			<visible>no</visible>
 		</control>
 		<import>BlackGlass.Xmas.xml</import>
+    <control>
+      <description>compatibility stub: headerText</description>
+      <type>label</type>
+      <id>9</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <label></label>
+    </control>
+    <control>
+      <description>compatibility stub: starimage1</description>
+      <type>image</type>
+      <id>101</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <texture>-</texture>
+    </control>
+    <control>
+      <description>compatibility stub: starimage2</description>
+      <type>image</type>
+      <id>102</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <texture>-</texture>
+    </control>
+    <control>
+      <description>compatibility stub: starimage3</description>
+      <type>image</type>
+      <id>103</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <texture>-</texture>
+    </control>
+    <control>
+      <description>compatibility stub: starimage4</description>
+      <type>image</type>
+      <id>104</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <texture>-</texture>
+    </control>
+    <control>
+      <description>compatibility stub: starimage5</description>
+      <type>image</type>
+      <id>105</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <texture>-</texture>
+    </control>
+    <control>
+      <description>compatibility stub: starimage6</description>
+      <type>image</type>
+      <id>106</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <texture>-</texture>
+    </control>
+    <control>
+      <description>compatibility stub: starimage7</description>
+      <type>image</type>
+      <id>107</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <texture>-</texture>
+    </control>
+    <control>
+      <description>compatibility stub: starimage8</description>
+      <type>image</type>
+      <id>108</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <texture>-</texture>
+    </control>
+    <control>
+      <description>compatibility stub: starimage9</description>
+      <type>image</type>
+      <id>109</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <texture>-</texture>
+    </control>
+    <control>
+      <description>compatibility stub: starimage10</description>
+      <type>image</type>
+      <id>110</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <texture>-</texture>
+    </control>
 	</controls>
 </window>
