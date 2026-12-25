@@ -8,8 +8,8 @@ Basic Home tile wall, a theme folder (Xmas) and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Version | 2.8.5.0 (port) |
-| Package | `BlackGlass-2.8.5.0-MP139.mpe1`, 74,258,395 bytes, 2,845 files |
+| Version | 2.8.6.0 (port) |
+| Package | `BlackGlass-2.8.6.0-MP139.mpe1`, 74,258,395 bytes, 2,845 files |
 | Resolution | Original 1280x720 skin layout (scaled by the MediaPortal 1.39 skin engine) |
 | Static audit | 551 root XML, 0 parse errors; the 134 ingested plugin XML parse and resolve all imports (0 unresolved); plugin textures remain plugin-provided |
 | Client test | x64 and x86: `Main: Skin is Black Glass using theme Skin default`; Basic Home renders the 7x3 curved tile wall with header logo, clock/date and selected `TV` label; Xmas theme renders on x64 (`using theme Xmas`) |
@@ -18,6 +18,7 @@ Basic Home tile wall, a theme folder (Xmas) and plugin window skins.
 ## Changes
 
 - 2.8.3.0: `FritzManager.xml` carries the FritzBox Feed label control (id 4711, property `headerLabel`) from the FritzBox plugin's Black Glass layout; FritzBox no longer logs a missing control id for Black Glass.
+- 2.8.6.0: MPEIPlugin compatibility stub controls added to the Extensions layouts where the skin's older layout lacked the bound control ids (myextensions2.xml 9/10/11, myextensions2settings.xml 3, myextensions2info.xml 9); P4 sweep after standalone install into both portable clients: MPEIPlugin window 801 opens on all 21 complete skins x64 and x86 with 0 missing controls, 0 skin errors.
 - 2.8.5.0: `myprograms.xml` adapted to the 1.39 MyPrograms layout contract: the Layout and Switch View buttons are menubutton controls (controls 2 and 5), Refresh stays control 4, and the window carries the invisible sort button stub (control 3). MyPrograms no longer logs missing control ids or button type conversion errors for Black Glass. Both the layout and its Xmas theme copy were adapted. P4 sweep after standalone install into both portable clients: MyPrograms window 3 opens on x64 and x86, 0 missing controls, 0 log errors, 0 skin errors.
 - 2.8.4.0: `myEmulators.xml` (and the Xmas theme copy) carries the invisible MyEmulators compatibility stub controls (9 `headerText`, 101-110 `starimage1-10`) from the plugin layout; MyEmulators no longer logs missing control ids for Black Glass.
 - Owns the plugin layouts: 308 plugin window layouts and media that plugin packages used to install into the Black Glass folder are now shipped by the skin package (444 plugin payload entries in the plugin manifests: 27 were already present, 109 divergent existing files were kept).
@@ -61,6 +62,6 @@ Basic Home tile wall, a theme folder (Xmas) and plugin window skins.
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`BlackGlass-2.8.5.0-MP139.mpe1`, then select Black Glass in the skin settings.
+`BlackGlass-2.8.6.0-MP139.mpe1`, then select Black Glass in the skin settings.
 
 Origin and licence: see `NOTICE.md`.
