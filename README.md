@@ -8,8 +8,8 @@ Basic Home tile wall, a theme folder (Xmas) and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Version | 2.8.2.0 (port) |
-| Package | `BlackGlass-2.8.2.0-MP139.mpe1`, 74,257,760 bytes, 2,845 files |
+| Version | 2.8.3.0 (port) |
+| Package | `BlackGlass-2.8.3.0-MP139.mpe1`, 74,257,934 bytes, 2,845 files |
 | Resolution | Original 1280x720 skin layout (scaled by the MediaPortal 1.39 skin engine) |
 | Static audit | 551 root XML, 0 parse errors; the 134 ingested plugin XML parse and resolve all imports (0 unresolved); plugin textures remain plugin-provided |
 | Client test | x64 and x86: `Main: Skin is Black Glass using theme Skin default`; Basic Home renders the 7x3 curved tile wall with header logo, clock/date and selected `TV` label; Xmas theme renders on x64 (`using theme Xmas`) |
@@ -17,6 +17,7 @@ Basic Home tile wall, a theme folder (Xmas) and plugin window skins.
 
 ## Changes
 
+- 2.8.3.0: `FritzManager.xml` carries the FritzBox Feed label control (id 4711, property `headerLabel`) from the FritzBox plugin's Black Glass layout; FritzBox no longer logs a missing control id for Black Glass.
 - Owns the plugin layouts: 308 plugin window layouts and media that plugin packages used to install into the Black Glass folder are now shipped by the skin package (444 plugin payload entries in the plugin manifests: 27 were already present, 109 divergent existing files were kept).
 - `movingpictures.xml`, `TVSeries.xml`, `mvCentral.xml` and `myLyrics.xml` adopted the plugins' invisible compatibility stub controls; the existing Black Glass designs were kept.
 - Restored the missing kernel includes `common.time.xml`, `common.settings.xml`
