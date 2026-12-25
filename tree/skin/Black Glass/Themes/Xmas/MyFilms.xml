@@ -804,5 +804,75 @@
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
 <import>BlackGlass.Xmas.xml</import>
-	</controls>
+	    <control>
+      <description>compat stub 8</description>
+      <type>button</type>
+      <id>8</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>compat stub 36</description>
+      <type>label</type>
+      <id>36</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>compat stub 37</description>
+      <type>label</type>
+      <id>37</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>compat stub 38</description>
+      <type>label</type>
+      <id>38</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>compat stub 39</description>
+      <type>label</type>
+      <id>39</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>compat stub 40</description>
+      <type>label</type>
+      <id>40</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>compat stub 41</description>
+      <type>label</type>
+      <id>41</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+    </control>
+  </controls>
 </window>
