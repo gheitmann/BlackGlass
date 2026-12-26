@@ -149,7 +149,7 @@
 			</control>
 
 			<control>
-				<type>fadelabel</type>
+				<type>textboxscrollup</type>
 				<description>Genre</description>
 				<id>40</id>
 				<posX>30</posX>
