@@ -107,3 +107,9 @@ Package 2.8.12.0 rebuilt with the replaced layout member(s); bytes otherwise ide
 Round-2 plugin layout fixes for MediaPortal 1.39: `hiddenmenu_tab_up.png`, `SleepControl.xml`, `SleepControl.xml`, `mvCentral.xml`, `myEmulators.xml`, `mvCentral.xml`, `myEmulators.xml`. Control types in the plugin-owned [SkinControl] layouts match the classes the plugins cast to, missing textures are shipped by the skin, SleepControl (window 3360) and HTPCInfoSummary carry the controls the plugins bind.
 
 Package 2.8.13.0 rebuilt with the replaced/added payload members; bytes otherwise identical to the previous package. Retested in both portable clients after the round-2 fixes; see mp-tools/final-verification for the per-case evidence.
+
+## MailTip footer buttons (2.8.14.0)
+
+`MailTip.xml`: the five footer buttons (control ids 2, 3, 4, 5, 9) are wider so "Loeschen/Papierkorb", "Alle loeschen", "Anhaenge speichern" and "Synchronisieren" are no longer clipped.
+
+Package 2.8.14.0 rebuilt with the replaced layout member; bytes otherwise identical to the previous package.
