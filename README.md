@@ -121,3 +121,9 @@ MediaPortal 1.39 skin layout fix.
 * Add `SkinInfo.xml` (window 7982, MediaPortal.Plugins.mySkinInfo.GUISkinInfo) with the contract controls 0, 1, 2 and 3 (skin info page with Back control). The skin previously had no layout for window 7982, so the plugin window fell back to the missing-skin-file screen.
 * Package 2.8.14.1 rebuilt with the added payload member; all other bytes unchanged.
 * Retested in both portable MediaPortal 1.39 clients (x64/x86); the SkinInfo window opens with the skin info page and Escape returns to Basic Home.
+
+## MyFilms skin interface version header (2.8.14.2)
+
+`MyFilms.xml` now carries the `<controls><settings><skininterfaceversion>` block (version 1.0) that the MyFilms plugin reads on every skin change. Without it the plugin shows the "Your MyFilms skin should be updated ... Required Version 'V1.0'" dialog.
+
+Package 2.8.14.2 rebuilt with the replaced layout member; bytes otherwise identical to the previous package.
