@@ -7,6 +7,16 @@
 	<define>#header.background:hover_myfilms.png</define>
 	<animation effect="fade" time="250" start="100" end="100">WindowClose</animation>
 	<controls>
+		<settings>
+			<skininterfaceversion>
+				<version>
+					<major>1</major>
+					<minor>0</minor>
+					<build>0</build>
+					<revision>0</revision>
+				</version>
+			</skininterfaceversion>
+		</settings>
 		<control>
 			<type>label</type>
 			<description>Label Visible for Group Views (Category, Country, Year, etc.</description>
