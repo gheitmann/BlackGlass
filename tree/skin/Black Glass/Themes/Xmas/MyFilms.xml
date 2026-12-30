@@ -93,7 +93,7 @@
 				<type>fadelabel</type>
 				<width>850</width>
 				<wrapString> : : : </wrapString>
-				<id>0</id>
+				<id>50</id>
 				<posX>30</posX>
 				<posY>10</posY>
 				<label>#header.label</label>
