@@ -17,7 +17,7 @@
     <control>
       <description>header</description>
       <type>label</type>
-      <id>4</id>
+      <id>0</id>
       <posX>53</posX>
       <posY>17</posY>
       <width>800</width>
@@ -41,7 +41,7 @@
     <control>
       <description>status</description>
       <type>label</type>
-      <id>5</id>
+      <id>0</id>
       <posX>88</posX>
       <posY>59</posY>
       <width>1133</width>
