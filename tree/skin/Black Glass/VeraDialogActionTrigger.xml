@@ -20,7 +20,7 @@
       <posY>33</posY>
       <width>800</width>
       <height>700</height>
-      <texture>context_background.png</texture>
+      texturecontext_background.pngcontext_background.png
     </control>
     <control>
         <type>label</type>
@@ -60,7 +60,7 @@
       <posX>520</posX>
       <posY>153</posY>
       <label>2553</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>FF393939</textcolor>
     </control>
     <control>
@@ -70,7 +70,7 @@
       <posX>640</posX>
       <posY>153</posY>
       <label>19011</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>FF393939</textcolor>
     </control>
     <control>
@@ -80,7 +80,7 @@
       <posX>760</posX>
       <posY>153</posY>
       <label>732</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>FF393939</textcolor>
    </control>
    <control>
@@ -90,7 +90,7 @@
       <posX>887</posX>
       <posY>153</posY>
       <label>2552</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>FF393939</textcolor>
     </control>
 
@@ -103,7 +103,7 @@
       <posX>347</posX>
       <posY>187</posY>
       <label>249</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>FF393939</textcolor>
     </control>
 
@@ -247,7 +247,7 @@
       <posX>347</posX>
       <posY>220</posY>
       <label>291</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>FF393939</textcolor>
     </control>
 
@@ -391,7 +391,7 @@
       <posX>347</posX>
       <posY>253</posY>
       <label>605</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>FF393939</textcolor>
     </control>
     <control>
@@ -534,7 +534,7 @@
       <posX>347</posX>
       <posY>287</posY>
       <label>652</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>FF393939</textcolor>
     </control>
     <control>
@@ -677,7 +677,7 @@
       <posX>347</posX>
       <posY>320</posY>
       <label>862</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>FF393939</textcolor>
     </control>
     <control>
@@ -820,7 +820,7 @@
       <posX>347</posX>
       <posY>353</posY>
       <label>2014</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>FF393939</textcolor>
     </control>
     <control>
@@ -963,7 +963,7 @@
       <posX>520</posX>
       <posY>387</posY>
       <label>3017</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>FF393939</textcolor>
     </control>
     <control>
@@ -973,7 +973,7 @@
       <posX>640</posX>
       <posY>387</posY>
       <label>1032</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>FF393939</textcolor>
     </control>
     <control>
@@ -983,7 +983,7 @@
       <posX>760</posX>
       <posY>387</posY>
       <label>1030</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>FF393939</textcolor>
    </control>
 
@@ -994,7 +994,7 @@
       <posX>347</posX>
       <posY>420</posY>
       <label>MediaPortal</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>FF393939</textcolor>
     </control>
     <control>
@@ -1105,7 +1105,7 @@
       <posX>380</posX>
       <posY>453</posY>
       <label>Key 0</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>FF393939</textcolor>
     </control>
     <control>
@@ -1115,7 +1115,7 @@
       <posX>520</posX>
       <posY>453</posY>
       <label>Key 1</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>FF393939</textcolor>
     </control>
     <control>
@@ -1125,7 +1125,7 @@
       <posX>640</posX>
       <posY>453</posY>
       <label>Key 2</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>FF393939</textcolor>
     </control>
     <control>
@@ -1135,7 +1135,7 @@
       <posX>760</posX>
       <posY>453</posY>
       <label>Key 3</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>FF393939</textcolor>
     </control>
     <control>
@@ -1145,7 +1145,7 @@
       <posX>887</posX>
       <posY>453</posY>
       <label>Key 4</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>FF393939</textcolor>
     </control>
 
@@ -1324,7 +1324,7 @@
       <posX>380</posX>
       <posY>520</posY>
       <label>Key 5</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>FF393939</textcolor>
     </control>
     <control>
@@ -1334,7 +1334,7 @@
       <posX>520</posX>
       <posY>520</posY>
       <label>Key 6</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>FF393939</textcolor>
     </control>
     <control>
@@ -1344,7 +1344,7 @@
       <posX>640</posX>
       <posY>520</posY>
       <label>Key 7</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>FF393939</textcolor>
     </control>
     <control>
@@ -1354,7 +1354,7 @@
       <posX>760</posX>
       <posY>520</posY>
       <label>Key 8</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>FF393939</textcolor>
     </control>
     <control>
@@ -1364,7 +1364,7 @@
       <posX>887</posX>
       <posY>520</posY>
       <label>Key 9</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>FF393939</textcolor>
     </control>
 
@@ -1541,7 +1541,7 @@
       <posX>347</posX>
       <posY>593</posY>
       <label>Scene shortcut with: * * numeric key # </label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>FF393939</textcolor>
     </control>
 

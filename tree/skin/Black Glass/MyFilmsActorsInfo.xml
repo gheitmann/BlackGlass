@@ -59,7 +59,7 @@
 		<control>
 			<description>Actor Name value</description>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>316</posX>
 			<posY>43</posY>
 			<width>467</width>
@@ -74,7 +74,7 @@
 		<!-- 		<control>
 			<description>Born</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>118</posX>
 			<posY>100</posY>
 			<label>686</label>
@@ -84,7 +84,7 @@
 		<control>
 			<description>Date of Birth</description>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>316</posX>
 			<posY>70</posY>
 			<width>474</width>
@@ -144,7 +144,7 @@
 		<control>
 			<type>image</type>
 			<description>Image logo</description>
-			<id>1</id>
+			<id>0</id>
 			<posX>53</posX>
 			<posY>100</posY>
 			<width>243</width>

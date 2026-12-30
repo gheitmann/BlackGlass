@@ -20,7 +20,7 @@
       <posY>100</posY>
       <width>512</width>
       <height>37</height>
-      <texture>dialogmenutop.png</texture>
+      texturedialogmenutop.pngdialogmenutop.png
     </control>
     <control>
       <type>image</type>
@@ -29,7 +29,7 @@
       <posY>137</posY>
       <width>512</width>
       <height>433</height>
-      <texture>dialogmenumiddle.png</texture>
+      texturedialogmenumiddle.pngdialogmenumiddle.png
     </control>
     <control>
       <type>image</type>
@@ -38,7 +38,7 @@
       <posY>570</posY>
       <width>512</width>
       <height>12</height>
-      <texture>dialogmenubottom.png</texture>
+      texturedialogmenubottom.pngdialogmenubottom.png
     </control>
     <control>
       <description>GFX-Heading "menu" text label</description>
@@ -48,7 +48,7 @@
       <posY>120</posY>
       <width>512</width>
       <label>924</label>
-      <font>mediastream12tc</font>
+      <font>font12</font>
       <textcolor>White</textcolor>
       <align>center</align>
     </control>
@@ -60,7 +60,7 @@
       <posY>155</posY>
       <width>512</width>
       <label>181</label>
-      <font>mediastream11c</font>
+      <font>font11</font>
       <align>center</align>
       <textcolor>FF025984</textcolor>
     </control>
@@ -95,7 +95,7 @@
       <IconYOff>4</IconYOff>
       <textXOff>2</textXOff>
       <textYOff>2</textYOff>
-      <font>mediastream12</font>
+      <font>font12</font>
       <textcolor>ffffffff</textcolor>
       <textXOff2>500</textXOff2>
       <textYOff2>50</textYOff2>

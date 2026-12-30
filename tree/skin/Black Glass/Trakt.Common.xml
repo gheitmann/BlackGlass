@@ -8,7 +8,7 @@
       <posY>23</posY>
       <width>45</width>
       <height>40</height>
-      <texture>icon_plugin.png</texture>
+      textureicon_plugin.pngicon_plugin.png
     </control>
     <control>
       <description>panel</description>
@@ -18,7 +18,7 @@
       <posY>97</posY>
       <width>1269</width>
       <height>598</height>
-      <texture>panel_trakt.png</texture>
+      texturepanel_trakt.pngpanel_trakt.png
     </control>
     <control>
       <description>button group</description>

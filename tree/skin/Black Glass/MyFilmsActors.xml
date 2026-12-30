@@ -105,7 +105,7 @@
 		</control>
 		<control>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>20</posX>
 			<posY>3</posY>
 			<label>#header.label</label>
@@ -361,7 +361,7 @@
 		<control>
 			<description>Current program title</description>
 			<type>label</type>
-			<id>1027</id>
+			<id>0</id>
 			<posX>20</posX>
 			<posY>323</posY>
 			<width>500</width>
@@ -444,7 +444,7 @@
 		<control>
 			<type>label</type>
 			<description>Title (Thumbs)</description>
-			<id>1027</id>
+			<id>0</id>
 			<posX>20</posX>
 			<posY>20</posY>
 			<width>813</width>
@@ -457,7 +457,7 @@
 		<control>
 			<type>label</type>
 			<description>Year and Genre and Runtime (Thumbs)</description>
-			<id>1027</id>
+			<id>0</id>
 			<posX>20</posX>
 			<posY>38</posY>
 			<width>813</width>
@@ -470,7 +470,7 @@
 		</control> 
 		<!-- <control>
 			<type>label</type>
-			<id>2073</id>
+			<id>0</id>
 			<posX>789</posX>
 			<posY>38</posY>
 			<font>font10</font>
@@ -482,7 +482,7 @@
 		</control> -->
 		<control>
 			<type>label</type>
-			<id>2073</id>
+			<id>0</id>
 			<posX>7</posX>
 			<posY>466</posY>
 			<font>font10</font>
@@ -523,7 +523,7 @@
 		<control>
 			<description>Cover Art Glass Overlay</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>20</posX>
 			<posY>55</posY>
 			<width>189</width>
@@ -567,7 +567,7 @@
 			<animation effect="fade" time="250" start="75" reversible="false">WindowOpen</animation>
 			<control>
 				<type>image</type>
-				<id>1</id>
+				<id>0</id>
 				<posX>0</posX>
 				<posY>0</posY>
 				<width>279</width>
@@ -579,7 +579,7 @@
 
 			<control>
 				<type>label</type>
-				<id>1</id>
+				<id>0</id>
 				<posX>20</posX>
 				<posY>23</posY>
 				<label>924</label>
@@ -589,7 +589,7 @@
 			</control> 
 			<control>
 				<type>image</type>
-				<id>1</id>
+				<id>0</id>
 				<posX>0</posX>
 				<posY>31</posY>
 				<width>257</width>

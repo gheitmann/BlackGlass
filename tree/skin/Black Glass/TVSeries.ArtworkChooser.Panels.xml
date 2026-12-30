@@ -22,7 +22,7 @@
       <posX>53</posX>
       <posY>475</posY>
       <width>210</width>
-      <font>fontB12</font>
+      <font>font12</font>
       <textcolor>FF00b7ff</textcolor>
       <visible>facadeview.list+Control.IsVisible(50)+!string.equals(#TVSeries.Artwork.DataProvider,TMDb)+!string.equals(#itemcount,0)</visible>
       <animation effect="fade" time="250">WindowOpen</animation>
@@ -36,7 +36,7 @@
       <posX>53</posX>
       <posY>475</posY>
       <width>210</width>
-      <font>fontB12</font>
+      <font>font12</font>
       <textcolor>FF00b7ff</textcolor>
       <visible>facadeview.list+Control.IsVisible(50)+string.equals(#TVSeries.Artwork.DataProvider,TMDb)+!string.equals(#itemcount,0)</visible>
       <animation effect="fade" time="250">WindowOpen</animation>

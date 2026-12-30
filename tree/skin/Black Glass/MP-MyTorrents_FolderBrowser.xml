@@ -3,7 +3,7 @@
 <window>
   <controls>
     <control><description>folder panel</description><type>image</type><id>0</id>
-      <posX>300</posX><posY>113</posY><width>953</width><height>507</height><texture>mytorrents_universal_panel2.png</texture><visible>string.equals(#MyTorrents.FolderBrowser.Visible,yes)</visible></control>
+      <posX>300</posX><posY>113</posY><width>953</width><height>507</height><visible>string.equals(#MyTorrents.FolderBrowser.Visible,yes)</visible></control>
     <control><description>label</description><type>label</type><id>0</id>
       <posX>327</posX><posY>131</posY><width>900</width><label>Choose download folder</label><font>font14</font><textcolor>ffffffff</textcolor><align>left</align><visible>string.equals(#MyTorrents.FolderBrowser.Visible,yes)</visible></control>
     <control><description>label</description><type>fadelabel</type><id>0</id>

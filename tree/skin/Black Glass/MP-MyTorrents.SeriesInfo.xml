@@ -3,7 +3,7 @@
 <window>
   <controls>
     <control><description>series panel</description><type>image</type><id>0</id>
-      <posX>300</posX><posY>113</posY><width>953</width><height>507</height><texture>mytorrents_universal_panel2.png</texture><visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible></control>
+      <posX>300</posX><posY>113</posY><width>953</width><height>507</height><visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible></control>
     <control><description>banner</description><type>image</type><id>0</id>
       <posX>327</posX><posY>131</posY><width>667</width><height>123</height><texture>#MyTorrents.SeriesInfo.SeriesPoster</texture><keepaspectratio>yes</keepaspectratio><centered>yes</centered><visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible></control>
     <control><description>label</description><type>label</type><id>0</id>
@@ -16,7 +16,7 @@
       <posX>327</posX><posY>327</posY><width>900</width><height>110</height>
       <label>#MyTorrents.SeriesInfo.SeriesInfo</label><font>font10</font><visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible></control>
     <control><description>defaults bar</description><type>image</type><id>0</id>
-      <posX>327</posX><posY>445</posY><width>900</width><height>51</height><texture>mytorrents_universal_bar.png</texture><visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible></control>
+      <posX>327</posX><posY>445</posY><width>900</width><height>51</height><visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible></control>
     <control><description>label</description><type>label</type><id>0</id>
       <posX>340</posX><posY>451</posY><width>873</width><label>Downloads:  #MyTorrents.SeriesInfo.Defaults</label><font>font12</font><textcolor>ff7fd0ff</textcolor><align>left</align><visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible></control>
     <control><description>label</description><type>label</type><id>0</id>

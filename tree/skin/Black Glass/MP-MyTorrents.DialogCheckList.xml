@@ -6,9 +6,9 @@
   <allowoverlay>no</allowoverlay>
   <controls>
     <control><description>dim</description><type>image</type><id>0</id>
-      <posX>0</posX><posY>0</posY><width>1280</width><height>720</height><texture>mytorrents_universal_bar.png</texture></control>
+      <posX>0</posX><posY>0</posY><width>1280</width><height>720</height></control>
     <control><description>dialog panel</description><type>image</type><id>0</id>
-      <posX>373</posX><posY>113</posY><width>533</width><height>493</height><texture>mytorrents_universal_panel2.png</texture></control>
+      <posX>373</posX><posY>113</posY><width>533</width><height>493</height></control>
     <control><description>Heading</description><type>label</type><id>4</id>
       <posX>400</posX><posY>131</posY><width>480</width><label>-</label><font>font14</font></control>
     <control><description>Choices</description><type>checklistcontrol</type><id>3</id>

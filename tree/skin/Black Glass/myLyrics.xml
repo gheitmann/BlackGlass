@@ -341,7 +341,7 @@
 			<posY>570</posY>
 			<width>1225</width>
 			<height>160</height>
-			<texture>osd_bg.png</texture>
+			textureosd_bg.pngosd_bg.png
 			<animation effect="fade" time="150">WindowOpen</animation>
 		</control> -->
 
@@ -365,7 +365,7 @@
 			<posY>56</posY>
 			<width>400</width>
 			<height>484</height>
-			<texture>nowplaying_background.png</texture>
+			texturenowplaying_background.pngnowplaying_background.png
 			<animation effect="fade" time="150">WindowOpen</animation>
 		</control> -->
 

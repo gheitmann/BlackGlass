@@ -20,7 +20,7 @@
         <posY>197</posY>
         <width>693</width>
         <height>453</height>
-      <texture>context_background.png</texture>
+      texturecontext_background.pngcontext_background.png
     </control>
     <control>
         <type>label</type>
@@ -69,7 +69,7 @@
       <posY>320</posY>
       <label>Dit is een label!!!</label>
       <textcolor>FF393939</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
     </control>
     <control>
       <type>image</type>
@@ -90,7 +90,7 @@
       <posY>452</posY>
       <label>comment</label>
       <textcolor>FF393939</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
     </control>
 
     <control>
