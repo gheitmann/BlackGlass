@@ -25,6 +25,35 @@ import zipfile
 from pathlib import Path
 
 DEFAULT_INDEXER = r"C:\OpenCode\aMPed\_incoming\mpe\MpeIndex.exe"
+
+SECTIONS_TEMPLATE = r"C:\OpenCode\mp-tools\templates\sections.xml"
+
+
+def normalize_wizard(root):
+    """Replace <Sections> with the standard Welcome/Install/Setup Complete flow.
+
+    MpeCore's wizard dereferences Package.Groups for any ConditionGroup and
+    MpeInstaller.SectionPanels by PanelName without null checks. MpeIndex's own
+    "Default" group references broke packages whose group was called "Skin files"
+    and packages where only the Welcome section was present.
+    """
+    old = root.find("Sections")
+    tpl = ET.parse(SECTIONS_TEMPLATE).getroot()
+    for sec in tpl.find("Items").findall("SectionItem"):
+        sec.set("ConditionGroup", "")
+        sec.set("Condition", "None")
+        for act in sec.iter("ActionItem"):
+            act.set("ConditionGroup", "")
+        ig = sec.find("IncludedGroups")
+        if ig is not None:
+            ig.clear()
+    if old is not None:
+        idx = list(root).index(old)
+        root.remove(old)
+        root.insert(idx, tpl)
+    else:
+        root.append(tpl)
+
 SECTION_ACTION = "{0d7e4d1a-1f2f-4a0a-9b7f-0d1c6a1b2c31}"
 
 
@@ -93,7 +122,7 @@ def build_description(args, files):
 
     groups = el(root, "Groups")
     g_items = el(groups, "Items")
-    group = el(g_items, "GroupItem", Name="Skin files")
+    group = el(g_items, "GroupItem", Name="Default")
     el(group, "DisplayName", f"{args.name} skin")
     el(group, "DefaulChecked", "true")
     el(group, "Description", f"{args.name} skin files")
@@ -168,6 +197,7 @@ def main() -> None:
         sys.exit(f"MpeIndex fehlgeschlagen: {result.stdout} {result.stderr}")
 
     root = ET.parse(indexed).getroot()
+    normalize_wizard(root)
     # MpeIndex derives some GeneralInfo fields itself; enforce the explicit package metadata.
     general = root.find("GeneralInfo")
     if general is not None:
