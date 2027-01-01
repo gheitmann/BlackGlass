@@ -1,5 +1,13 @@
 # Black Glass for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://github.com/Tgxcorporation/blackglass
+- Original author(s): Tgx
+- Licence: No licence file in the upstream repository; all rights remain with the author.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Unofficial port of the **Black Glass** skin (upstream 2.8.1 by Tgx) to MediaPortal
 1.39, x86 and x64. Black Glass is the classic dark glass skin with the curved
 Basic Home tile wall, a theme folder (Xmas) and plugin window skins.
