@@ -16,8 +16,8 @@ Basic Home tile wall, a theme folder (Xmas) and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Version | 2.8.6.0 (port) |
-| Package | `BlackGlass-2.8.6.0-MP139.mpe1`, 74,258,395 bytes, 2,845 files |
+| Version | 2.8.14.2 (port) |
+| Package | `BlackGlass-2.8.14.2-MP139.mpe1`, 74,244,276 bytes, 2,847 files |
 | Resolution | Original 1280x720 skin layout (scaled by the MediaPortal 1.39 skin engine) |
 | Static audit | 551 root XML, 0 parse errors; the 134 ingested plugin XML parse and resolve all imports (0 unresolved); plugin textures remain plugin-provided |
 | Client test | x64 and x86: `Main: Skin is Black Glass using theme Skin default`; Basic Home renders the 7x3 curved tile wall with header logo, clock/date and selected `TV` label; Xmas theme renders on x64 (`using theme Xmas`) |
